@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{long long n;
+cin >> n;
+long long years = n /365 ;
+long long rem_days = n%365;
+long long months = rem_days /30;
+long long days = rem_days %30 ;
+cout << years << " years" << '\n';
+cout << months << " months" << '\n' ;
+cout << days << " days" << '\n';
+
+return 0;
+}
